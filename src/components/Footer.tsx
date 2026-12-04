@@ -21,7 +21,7 @@ export default function Footer({ variant = 'compact' }: FooterProps) {
                 Ghost<span className="dot"></span>
               </Link>
               <p style={{ color: 'var(--mute)', fontSize: 14, marginTop: 16, maxWidth: '34ch' }}>
-                中文文档 —— 基于 Ghost 官方文档翻译整理，帮助中文创作者更快上手。
+                基于 Ghost 官方文档翻译整理，帮助创作者更快上手。
               </p>
             </div>
             <div>
@@ -60,7 +60,7 @@ export default function Footer({ variant = 'compact' }: FooterProps) {
               </a>
             </span>
             <span>
-              非官方中文文档 · 内容译自{' '}
+              非官方文档 · 内容译自{' '}
               <a href="https://docs.ghost.org" target="_blank" rel="noreferrer">docs.ghost.org</a>
             </span>
           </div>

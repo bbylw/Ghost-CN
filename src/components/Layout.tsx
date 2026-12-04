@@ -20,8 +20,8 @@ export default function Layout() {
   // Document title + meta description per route
   useEffect(() => {
     const meta = PAGE_META[location.pathname] ?? {
-      title: '页面不存在 — Ghost 中文',
-      description: '你要找的页面不存在，回到首页继续浏览 Ghost 中文文档。',
+      title: '页面不存在 — Ghost',
+      description: '你要找的页面不存在，回到首页继续浏览。',
     };
     document.title = meta.title;
     let tag = document.querySelector<HTMLMetaElement>('meta[name="description"]');

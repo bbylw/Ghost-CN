@@ -30,29 +30,29 @@ export interface PageMeta {
 
 export const PAGE_META: Record<string, PageMeta> = {
   '/': {
-    title: 'Ghost 中文 — 彻底独立的专业内容发布平台',
+    title: 'Ghost — 彻底独立的专业内容发布平台',
     description:
-      'Ghost 中文文档。世界上最受欢迎的开源无头 Node.js CMS，为独立创作者与专业出版商打造。会员、订阅、新闻通讯、原生 API，一应俱全。',
+      '世界上最受欢迎的开源无头 Node.js CMS，为独立创作者与专业出版商打造。会员、订阅、新闻通讯、原生 API，一应俱全。',
   },
   '/introduction': {
-    title: '简介 — Ghost 中文',
+    title: '简介 — Ghost',
     description:
       'Ghost 与 WordPress、Substack 有何不同？内置会员、原生 API、专业编辑器、世界级 SEO —— 一次看懂 Ghost 的全部优势。',
   },
   '/install': {
-    title: '安装 — Ghost 中文',
+    title: '安装 — Ghost',
     description: 'Ghost 安装指南：Ghost-CLI、Ubuntu、Docker、本地与云托管。从本地开发到生产环境，一步到位。',
   },
   '/publishing': {
-    title: '内容发布 — Ghost 中文',
+    title: '内容发布 — Ghost',
     description: 'Ghost 的内容发布：编辑器、动态卡片、Lexical 文档存储、页面、标签与标签归档。',
   },
   '/members': {
-    title: '会员与订阅 — Ghost 中文',
+    title: '会员与订阅 — Ghost',
     description: 'Ghost 会员系统：无密码认证、内容分级、Stripe 直连、0% 收入分成。把受众变成可持续的业务。',
   },
   '/product': {
-    title: '产品方向 — Ghost 中文',
+    title: '产品方向 — Ghost',
     description: 'Ghost 如何做产品决策、如何提交功能请求，以及为什么开源意味着你不必等待核心团队。',
   },
 };

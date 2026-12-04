@@ -23,7 +23,6 @@ export default function Nav() {
       <div className="nav-row">
         <Link to="/" className="brand" onClick={handleClick} viewTransition>
           Ghost<span className="dot"></span>
-          <small>中文文档</small>
         </Link>
 
         <ul id="site-menu" className={`nav-links ${open ? 'open' : ''}`}>
