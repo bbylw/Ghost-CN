@@ -58,7 +58,7 @@ export default function Introduction() {
       <p>Ghost 的强大功能直接内置在核心中，可根据每个站点的需求自定义配置。以下是你入门时最可能关心的部分。</p>
 
       <h3 id="memberships">内置<em>会员与订阅</em></h3>
-      <p>Ghost 原生支持会员注册和付费订阅商务，让你把受众直接变成一份业务。它是唯一默认内置、且深度集成会员功能的平台。</p>
+      <p>Ghost 原生支持会员注册和付费订阅商务，让你把受众直接变成一份业务。它是唯一默认内置、且深度集成会员功能的平台，并支持礼品订阅与自动欢迎邮件序列。</p>
 
       <h3 id="api">对开发者友好的 API</h3>
       <p>Ghost 核心是一个自消费的 RESTful JSON API，管理端与前端完全解耦。归根结底它只是 <strong>Just JSON™</strong> —— 想完全以无头方式使用、自己写前端，完全可以。HackerNews 首页任意时刻都有 2–5 篇文章由 Ghost 提供服务。</p>

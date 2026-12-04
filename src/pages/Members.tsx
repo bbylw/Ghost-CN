@@ -9,6 +9,9 @@ const TOC = [
   { id: 'stripe', label: '连接 Stripe' },
   { id: 'fees', label: '交易费用' },
   { id: 'portability', label: '数据可移植性' },
+  { id: 'gifts', label: '礼品订阅' },
+  { id: 'sequences', label: '邮件序列' },
+  { id: 'gateways', label: '其他支付网关' },
 ];
 
 export default function Members() {
@@ -52,6 +55,15 @@ export default function Members() {
 
       <h3 id="portability">数据可移植性</h3>
       <p>所有会员、客户与业务数据都由你控制。会员列表可随时导出；订阅和计费在你自己的 Stripe 账户中，你保留完整所有权。</p>
+
+      <h3 id="gifts">礼品订阅</h3>
+      <p>读者可以购买一个月或一年的付费订阅，作为礼物送给他人。站点自带 <code>/#/portal/gift</code> 礼品链接：送礼者选择层级与时长并完成支付，收礼者确认姓名与邮箱即可开始阅读，无需信用卡。礼品订阅会计入付费会员分析，会员列表也支持按礼品订阅者筛选；到期前一周 Ghost 会自动发送提醒，收礼者可随时转为正式付费订阅，剩余礼品时长自动折算为免费试用。</p>
+
+      <h3 id="sequences">邮件序列</h3>
+      <p>为新加入的免费会员与付费会员设置自动欢迎邮件序列，按时间节奏逐步发送。Ghost 提供邮件序列的表现分析，方便持续优化欢迎流程。</p>
+
+      <h3 id="gateways">其他支付网关</h3>
+      <p>目前 Stripe 是唯一原生支持的支付服务商。如果所在地区无法使用 Stripe，可以通过 Patreon、PayPal 等第三方支付渠道收款，再借助 API 或 Zapier 在 Ghost 中创建会员。</p>
 
       <div className="callout"><span className="icon">✦</span><p>有想法或问题？访问<a href="https://forum.ghost.org/c/members" target="_blank" rel="noreferrer">论坛分类</a>，或关注<a href="https://ghost.org/changelog/" target="_blank" rel="noreferrer">更新日志</a>。</p></div>
 

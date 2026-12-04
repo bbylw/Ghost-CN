@@ -13,7 +13,7 @@
     <a href="https://ghost.org/">Ghost 官网</a> •
     <a href="https://forum.ghost.org">论坛</a> •
     <a href="https://docs.ghost.org">文档</a> •
-    <a href="https://github.com/TryGhost/Ghost/blob/main/.github/CONTRIBUTING.md">参与贡献</a> •
+    <a href="https://github.com/TryGhost/Ghost/blob/main/docs/README.md">参与贡献</a> •
     <a href="https://twitter.com/ghost">Twitter</a>
     <br /><br />
     <a href="https://ghost.org/">
@@ -34,7 +34,7 @@
 &nbsp;
 
 > [!NOTE]
-> 热爱开源？我们正在招聘！Ghost 正在寻找资深工程师[加入团队](https://careers.ghost.org)，与我们全职共事。
+> 热爱开源？我们正在招聘！Ghost 正在寻找 Staff 工程师[加入团队](https://careers.ghost.org)，与我们全职共事。
 
 <a href="https://ghost.org/"><img src="https://user-images.githubusercontent.com/353959/169805900-66be5b89-0859-4816-8da9-528ed7534704.png" alt="彻底独立的专业内容发布平台。Ghost 是最受欢迎的开源无头 Node.js CMS，可与你熟悉和喜爱的各种工具无缝协作。" /></a>
 
@@ -79,7 +79,7 @@ ghost install
 
 ### 贡献者与进阶开发者
 
-如果你希望为 Ghost 贡献代码，或者想改造/定制核心文件，我们建议你遵循完整的开发环境搭建指南：[贡献者指南](https://ghost.org/docs/contributing/) • [开发者环境搭建](https://ghost.org/docs/install/source/)
+如果你想为 Ghost 贡献代码，请从[贡献者指南](https://github.com/TryGhost/Ghost/blob/main/.github/CONTRIBUTING.md)开始；需要在 monorepo 中开发，请参阅[代码库文档](https://github.com/TryGhost/Ghost/blob/main/docs/README.md)。
 
 &nbsp;
 
