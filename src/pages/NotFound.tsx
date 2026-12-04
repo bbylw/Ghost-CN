@@ -25,13 +25,13 @@ export default function NotFound() {
             <span className="index">/introduction</span>
             <h3>简介 &amp; 核心功能</h3>
             <p>从这里开始了解 Ghost。</p>
-            <span className="arrow">开始阅读 →</span>
+            <span className="arrow">开始阅读</span>
           </Link>
           <Link to="/" className="doc-card narrow">
             <span className="index">/</span>
             <h3>返回首页</h3>
             <p>浏览全部文档章节。</p>
-            <span className="arrow">回到首页 →</span>
+            <span className="arrow">回到首页</span>
           </Link>
         </div>
       </main>

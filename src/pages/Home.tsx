@@ -57,25 +57,25 @@ export default function Home() {
                 <span className="index">/introduction</span>
                 <h3>简介 &amp; 核心功能</h3>
                 <p>Ghost 与 WordPress、Substack 有何不同？内置会员、原生 API、专业编辑器、世界级 SEO —— 一次看懂它的全部优势。</p>
-                <span className="arrow">开始阅读 →</span>
+                <span className="arrow">开始阅读</span>
               </Link>
               <Link to="/install" className="doc-card narrow tall reveal" style={{ '--i': 1 } as React.CSSProperties}>
                 <span className="index">/install</span>
                 <h3>安装</h3>
                 <p>Ghost-CLI、Ubuntu、Docker、本地与云托管。</p>
-                <span className="arrow">部署 →</span>
+                <span className="arrow">部署</span>
               </Link>
               <Link to="/publishing" className="doc-card narrow reveal" style={{ '--i': 2 } as React.CSSProperties}>
                 <span className="index">/publishing</span>
                 <h3>内容发布</h3>
                 <p>编辑器、动态卡片、Lexical 存储、标签与页面。</p>
-                <span className="arrow">创作 →</span>
+                <span className="arrow">创作</span>
               </Link>
               <Link to="/members" className="doc-card wide reveal" style={{ '--i': 3 } as React.CSSProperties}>
                 <span className="index">/members</span>
                 <h3>会员与订阅</h3>
                 <p>把受众变成可持续的业务。无密码认证、Stripe 直连、内容分级、0% 收入分成 —— 全部原生内置。</p>
-                <span className="arrow">建立收入 →</span>
+                <span className="arrow">建立收入</span>
               </Link>
             </div>
           </div>
@@ -96,27 +96,27 @@ export default function Home() {
             <div className="doc-grid">
               <Link to="/product" className="doc-card reveal">
                 <span className="index">/product</span><h3>产品方向</h3>
-                <p>我们如何做决策、如何提交功能请求、路线图如何运作。</p><span className="arrow">了解理念 →</span>
+                <p>我们如何做决策、如何提交功能请求、路线图如何运作。</p><span className="arrow">了解理念</span>
               </Link>
               <a href="https://docs.ghost.org/themes/" target="_blank" rel="noreferrer" className="doc-card reveal" style={{ '--i': 1 } as React.CSSProperties}>
                 <span className="index">/themes</span><h3>主题指南</h3>
-                <p>用 Handlebars 构建完全自定义的设计模板。</p><span className="arrow">开始构建 ↗</span>
+                <p>用 Handlebars 构建完全自定义的设计模板。</p><span className="arrow">开始构建</span>
               </a>
               <a href="https://docs.ghost.org/content-api/" target="_blank" rel="noreferrer" className="doc-card reveal" style={{ '--i': 2 } as React.CSSProperties}>
                 <span className="index">/content-api</span><h3>Content API</h3>
-                <p>Just JSON™。以编程方式读写 Ghost 内容的 REST API。</p><span className="arrow">查看 API ↗</span>
+                <p>Just JSON™。以编程方式读写 Ghost 内容的 REST API。</p><span className="arrow">查看 API</span>
               </a>
               <a href="https://docs.ghost.org/jamstack/" target="_blank" rel="noreferrer" className="doc-card reveal" style={{ '--i': 3 } as React.CSSProperties}>
                 <span className="index">/jamstack</span><h3>JAMstack 框架</h3>
-                <p>Next、Nuxt、Gatsby、Eleventy —— 任意静态框架皆可。</p><span className="arrow">集成 ↗</span>
+                <p>Next、Nuxt、Gatsby、Eleventy —— 任意静态框架皆可。</p><span className="arrow">集成</span>
               </a>
               <a href="https://docs.ghost.org/migration/" target="_blank" rel="noreferrer" className="doc-card reveal" style={{ '--i': 4 } as React.CSSProperties}>
                 <span className="index">/migration</span><h3>迁移指南</h3>
-                <p>从 WordPress、Substack、Medium 导入内容、会员与支付。</p><span className="arrow">导入数据 ↗</span>
+                <p>从 WordPress、Substack、Medium 导入内容、会员与支付。</p><span className="arrow">导入数据</span>
               </a>
               <a href="https://ghost.org/changelog" target="_blank" rel="noreferrer" className="doc-card reveal" style={{ '--i': 5 } as React.CSSProperties}>
                 <span className="index">/changelog</span><h3>更新日志</h3>
-                <p>持续发布的改进与新功能，全部公开可见。</p><span className="arrow">查看动态 ↗</span>
+                <p>持续发布的改进与新功能，全部公开可见。</p><span className="arrow">查看动态</span>
               </a>
             </div>
           </div>

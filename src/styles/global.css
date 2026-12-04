@@ -223,7 +223,6 @@ button:focus-visible {
     transition: all .2s ease;
 }
 .nav-cta:hover { color: var(--ink); background: var(--paper); border-color: var(--paper); }
-.nav-cta::after { content: '↗'; font-size: 14px; }
 
 .nav-burger {
     display: none;
@@ -378,7 +377,6 @@ button:focus-visible {
     border-color: var(--line-strong);
 }
 .btn-ghost:hover { border-color: var(--paper); color: var(--paper); }
-.btn::after { content: '→'; font-family: var(--font-display); }
 
 /* Stats strip under hero */
 .stats {
@@ -587,14 +585,6 @@ section.chapter {
     position: relative;
 }
 .community a:hover { background: var(--ink-2); color: var(--accent); }
-.community a::after {
-    content: '↗';
-    position: absolute;
-    top: 24px; right: 24px;
-    color: var(--mute);
-    transition: transform .2s ease, color .2s ease;
-}
-.community a:hover::after { color: var(--accent); transform: translate(2px, -2px); }
 
 .community strong {
     font-family: var(--font-display);

@@ -10,7 +10,7 @@ export default function PageNav({ prev, next }: PageNavProps) {
     <div className="page-nav">
       {prev ? (
         <Link to={prev.to} viewTransition>
-          <small>← 上一章</small>
+          <small>上一章</small>
           <strong>{prev.label}</strong>
         </Link>
       ) : (
@@ -18,7 +18,7 @@ export default function PageNav({ prev, next }: PageNavProps) {
       )}
       {next ? (
         <Link to={next.to} className="next" viewTransition>
-          <small>下一章 →</small>
+          <small>下一章</small>
           <strong>{next.label}</strong>
         </Link>
       ) : (
